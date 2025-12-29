@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<link rel="manifest" href="manifest.json">
+
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service-worker.js");
+  }
+</script>
+  <meta charset="UTF-8">
+  <title>Pro Image Resizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Image Resizer</h1>
+  <p>Resize image to KB or MB without losing quality</p>
+
+  <input type="file" id="imageInput" accept="image/*">
+
+  <div class="size-box">
+    <input type="number" id="targetSize" placeholder="Enter size">
+    <select id="sizeType">
+      <option value="kb">KB</option>
+      <option value="mb">MB</option>
+    </select>
+  </div>
+
+  <button onclick="resizeImage()">Resize Image</button>
+
+  <canvas id="canvas"></canvas>
+
+  <a id="downloadLink" download="resized-image.jpg">Download Image</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

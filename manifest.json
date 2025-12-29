@@ -1,0 +1,8 @@
+{
+  "name": "Image Resizer",
+  "short_name": "Resizer",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#667eea",
+  "theme_color":"#667eea"
+}
